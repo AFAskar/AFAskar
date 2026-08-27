@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 # 💫 About Me:
-👋 Hi, I’m a Full Stack Developer focused on JavaScript/TypeScript  <br>🎓 Wrapping up my BSc in Computer Science  <br>🧑‍💻 7+ years of freelance experience building scalable web apps  <br>🌱 Exploring DevOps & Cyber Security — always open to advice or mentorship  <br>💬 Ask me about my Homelab — I can talk your ears off!  <br>🤝 Open to collaboration on open-source, dev tools, or anything web-related  <br> 📫 DM me on [Linkedin](https://www.linkedin.com/in/af-askar/) or [Twitter/X](https://x.com/Askar_AF) <br> 📖 Also writing at my [Blog](https://askardesign.com)<br>
+👋 Hi, I’m a System Administrator focused on Linux and Cloud Infrastructure  <br>🎓 Holding a BSc in Computer Science  <br>🧑‍💻 7+ years of freelance experience building and deploying scalable Applications  <br>🌱 Exploring DevOps & Cyber Security — always open to advice or mentorship  <br>💬 Ask me about my [Homelab](https://github.com/afaskar/homelab) — I can talk your ears off!  <br>🤝 Open to collaboration on open-source, dev tools, or anything Infrastructure  <br> 📫 DM me on [Linkedin](https://www.linkedin.com/in/af-askar/) or [Twitter/X](https://x.com/Askar_AF) <br> 📖 Also writing at my [Blog](https://askardesign.com)<br>
 
 
 # 💻 Tech Stack:
@@ -23,11 +23,3 @@ Here are some ideas to get you started:
 ![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Vultr](https://img.shields.io/badge/Vultr-007BFC.svg?style=for-the-badge&logo=vultr) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 # Things i Run on my Homelab
 ![Home Assistant](https://img.shields.io/badge/home%20assistant-%2341BDF5.svg?style=for-the-badge&logo=home-assistant&logoColor=white) ![Jellyfin](https://img.shields.io/badge/jellyfin-%23000B25.svg?style=for-the-badge&logo=Jellyfin&logoColor=00A4DC) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Wireguard](https://img.shields.io/badge/wireguard-%2388171A.svg?style=for-the-badge&logo=wireguard&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![FFmpeg](https://shields.io/badge/FFmpeg-%23171717.svg?logo=ffmpeg&style=for-the-badge&labelColor=171717&logoColor=5cb85c) 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=AFAskar&theme=dark&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=AFAskar&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AFAskar&theme=dark&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
-
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=AFAskar&limit=5&theme=dark&combine_all_yearly_contributions=true)
